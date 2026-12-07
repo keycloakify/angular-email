@@ -279,8 +279,8 @@ importers:
         specifier: ^12.0.0
         version: 12.0.0
       juice:
-        specifier: ^12.2.6
-        version: 12.2.6
+        specifier: ^12.2.7
+        version: 12.2.7
       npm-check-updates:
         specifier: ^23.1.1
         version: 23.1.1
@@ -414,6 +414,7 @@ packages:
   '@angular/animations@22.3.0':
     resolution: {integrity: sha512-Sr+EOGi0/KXZpsEd1j94s+CtzY+5DmoFlVWj0+fmz3D1Ew8UKz102ecFgY94G4OOhLbqe+NS2xpwijYFPLbF+g==}
     engines: {node: ^22.22.3 || ^24.15.0 || >=26.0.0}
+    deprecated: '@angular/animations is deprecated. Use `animate.enter` and `animate.leave` instead. For more information see: https://v22.angular.dev/guide/animations.'
     peerDependencies:
       '@angular/core': 22.3.0
 
@@ -521,6 +522,7 @@ packages:
   '@angular/platform-browser-dynamic@22.3.0':
     resolution: {integrity: sha512-Ri4LpCKmmZE+oIF02+69DoLHiiBmVajXjx/vnVpKEZTKzgovrf9yF4Iu8/HCcCe+kjlmAc6ldKeBihmDMoLBEg==}
     engines: {node: ^22.22.3 || ^24.15.0 || >=26.0.0}
+    deprecated: '@angular/platform-browser-dynamic is deprecated. Use `@angular/platform-browser` instead.'
     peerDependencies:
       '@angular/common': 22.3.0
       '@angular/compiler': 22.3.0
@@ -3116,8 +3118,8 @@ packages:
   jsonc-parser@3.3.1:
     resolution: {integrity: sha512-HUgH65KyejrUFPvHFPbqOY0rsFip3Bo5wb4ngvdi1EpCYWUQDC5V+Y7mZws+DLkr4M//zQJoanu1SP+87Dv1oQ==}
 
-  juice@12.2.6:
-    resolution: {integrity: sha512-dajL5aaskzBPPmPIYMmhHjM+SZVnMlXQ82/hN4KaTygo9NZ6MyhbeenTu5+FuFC7ePxmJmRtB6mEHh8dq0QssQ==}
+  juice@12.2.7:
+    resolution: {integrity: sha512-AA3RzaSdB1GCZPRJ7Ba4awZCl4cpG9rqPJFHNI1kfcoesxoL1jJVreIsUgV89WbS+EuJstrao8+6vhcnlL6Eng==}
     engines: {node: '>=22.12.0'}
     hasBin: true
 
@@ -5027,13 +5029,17 @@ snapshots:
     dependencies:
       postcss: 8.5.33
 
-  '@csstools/selector-resolve-nested@4.0.2(postcss-selector-parser@7.1.6)':
+  '@csstools/selector-resolve-nested@4.0.2(postcss-selector-parser@7.2.1)':
     dependencies:
-      postcss-selector-parser: 7.1.6
+      postcss-selector-parser: 7.2.1
 
   '@csstools/selector-specificity@6.0.1(postcss-selector-parser@7.1.6)':
     dependencies:
       postcss-selector-parser: 7.1.6
+
+  '@csstools/selector-specificity@6.0.1(postcss-selector-parser@7.2.1)':
+    dependencies:
+      postcss-selector-parser: 7.2.1
 
   '@csstools/utilities-for-private-properties@1.0.1(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)(postcss@8.5.33)':
     dependencies:
@@ -6776,7 +6782,7 @@ snapshots:
 
   jsonc-parser@3.3.1: {}
 
-  juice@12.2.6:
+  juice@12.2.7:
     dependencies:
       cheerio: 1.2.0
       commander: 15.1.0
@@ -6784,7 +6790,7 @@ snapshots:
       postcss: 8.5.33
       postcss-nesting: 14.0.3(postcss@8.5.33)
       postcss-safe-parser: 7.0.1(postcss@8.5.33)
-      postcss-selector-parser: 7.1.6
+      postcss-selector-parser: 7.2.1
       web-resource-inliner: 8.0.0
 
   keyv@5.6.0:
@@ -7314,10 +7320,10 @@ snapshots:
 
   postcss-nesting@14.0.3(postcss@8.5.33):
     dependencies:
-      '@csstools/selector-resolve-nested': 4.0.2(postcss-selector-parser@7.1.6)
-      '@csstools/selector-specificity': 6.0.1(postcss-selector-parser@7.1.6)
+      '@csstools/selector-resolve-nested': 4.0.2(postcss-selector-parser@7.2.1)
+      '@csstools/selector-specificity': 6.0.1(postcss-selector-parser@7.2.1)
       postcss: 8.5.33
-      postcss-selector-parser: 7.1.6
+      postcss-selector-parser: 7.2.1
 
   postcss-opacity-percentage@3.0.0(postcss@8.5.33):
     dependencies:
