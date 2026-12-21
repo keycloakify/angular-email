@@ -61,7 +61,7 @@
     "tailwindcss": "^4.3.5",
     "termost": "^2.0.0",
     "tsx": "^4.23.16",
-    "typescript": "~6.0.3",
+    "typescript": "~7.1.2",
     "typescript-eslint": "8.76.0"
   },
   "engines": {
